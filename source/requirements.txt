@@ -1,0 +1,1 @@
+set -astreamlit==1.52.2
